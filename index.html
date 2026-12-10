@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Unarr — one small binary for Sonarr, Radarr, Prowlarr and Lidarr</title>
+  <meta name="description" content="Unarr is one small binary that replaces Sonarr, Radarr, Prowlarr and Lidarr: the same APIs, the official web UIs and the same API keys, in a fraction of the memory.">
+  <meta property="og:title" content="Unarr — one arr instead of four">
+  <meta property="og:description" content="Sonarr, Radarr, Prowlarr and Lidarr in one small binary: same APIs, same web UIs, a fraction of the memory.">
+  <meta property="og:image" content="https://unarr-hq.github.io/assets/icon-512.png">
+  <link rel="icon" href="assets/favicon.png">
+  <link rel="stylesheet" href="assets/style.css?v=1">
+  <script>document.documentElement.classList.remove('no-js')</script>
+</head>
+<body>
+  <header class="nav" id="nav">
+    <div class="wrap">
+      <a class="brand" href="./"><img class="logo" src="assets/icon.png" alt="">Unarr</a>
+      <nav class="links">
+        <a href="#personalities">Personalities</a>
+        <a href="#move">Moving over</a>
+        <a href="#features">Features</a>
+        <a href="#faq">FAQ</a>
+        <a href="https://github.com/unarr-hq/unarr">GitHub</a>
+        <a class="btn primary" href="#get">Get Unarr</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <img class="icon logo reveal" src="assets/icon-512.png" alt="Unarr logo" width="512" height="512">
+        <p class="eyebrow reveal d1">Free and open source · preview</p>
+        <h1 class="reveal d1">One arr instead&nbsp;of&nbsp;four.</h1>
+        <p class="lead reveal d2">Unarr is one small binary that replaces Sonarr, Radarr, Prowlarr and Lidarr. The same APIs, the official web UIs and the same API keys, with your databases imported at first start, so everything around them keeps working.</p>
+        <div class="btns reveal d3">
+          <a class="btn primary" href="#get">Get Unarr</a>
+          <a class="btn" href="https://github.com/unarr-hq/unarr">View the source</a>
+        </div>
+        <p class="note reveal d3">A Docker image for amd64 and arm64 · written in Rust</p>
+
+        <div class="mem reveal zoom">
+          <h3>A fraction of the memory</h3>
+          <p>Memory at rest, the originals and Unarr measured on the same machine.</p>
+          <div class="mrow">
+            <div class="lbl">Sonarr, Radarr and Prowlarr <small>Prowlarr's test fixture</small></div>
+            <div class="bar"><span>Originals</span><span class="track"><i style="--w:88%"></i><b>914 MiB</b></span></div>
+            <div class="bar u"><span>Unarr</span><span class="track"><i style="--w:4.8%"></i><b>50 MiB</b></span></div>
+          </div>
+          <div class="mrow">
+            <div class="lbl">Sonarr and Radarr <small>38 series and 193 movies</small></div>
+            <div class="bar"><span>Originals</span><span class="track"><i style="--w:50.2%"></i><b>522 MiB</b></span></div>
+            <div class="bar u"><span>Unarr</span><span class="track"><i style="--w:3.9%"></i><b>40 MiB</b></span></div>
+          </div>
+          <div class="mrow">
+            <div class="lbl">Lidarr <small>Lidarr's test fixture</small></div>
+            <div class="bar"><span>Original</span><span class="track"><i style="--w:25.2%"></i><b>262 MiB</b></span></div>
+            <div class="bar u"><span>Unarr</span><span class="track"><i style="--w:2.8%"></i><b>29 MiB</b></span></div>
+          </div>
+          <p class="foot">In daily use, with three personalities searching, importing and syncing, Unarr's memory had a daily median of 113 to 133 MiB over a week.</p>
+        </div>
+
+        <div class="strip reveal">
+          <span>Same APIs</span>
+          <span>Official web UIs</span>
+          <span>Same API keys</span>
+          <span>Databases imported</span>
+          <span>Originals left untouched</span>
+          <span>One static binary</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter alt" id="personalities">
+      <div class="wrap">
+        <div class="chapter-head reveal">
+          <h2>Four applications, one process.</h2>
+          <p>Each application Unarr replaces runs inside it as a <em>personality</em>, with its own port, database, settings and API key. Run one, or all four.</p>
+        </div>
+        <div class="pers">
+          <div class="per reveal" style="--c:var(--sonarr)"><h3>Sonarr</h3><span class="port">:8989 · /api/v3</span><p>Series: monitoring, search, grabs, import and rename.</p></div>
+          <div class="per reveal d1" style="--c:var(--radarr)"><h3>Radarr</h3><span class="port">:7878 · /api/v3</span><p>Movies, collections and IMDb lists.</p></div>
+          <div class="per reveal d2" style="--c:var(--prowlarr)"><h3>Prowlarr</h3><span class="port">:9696 · /api/v1</span><p>Indexers, Cardigann definitions, and the sync into the other apps.</p></div>
+          <div class="per reveal d3" style="--c:var(--lidarr)"><h3>Lidarr</h3><span class="port">:8686 · /api/v1</span><p>Artists and albums, with fingerprints through <code>fpcalc</code>.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter" id="clients">
+      <div class="wrap">
+        <div class="chapter-head reveal">
+          <h2>Your other tools won't notice.</h2>
+          <p>Clients see the same APIs, the same SignalR feed and the same API keys at the same addresses. These were run against Unarr and needed no change:</p>
+        </div>
+        <div class="clients reveal">
+          <span class="chip">Prowlarr sync</span><span class="chip">Bazarr</span><span class="chip">Recyclarr</span><span class="chip">Unpackerr</span><span class="chip">Cleanuparr</span>
+        </div>
+        <div class="grid">
+          <div class="card reveal"><div class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4.5" width="18" height="15" rx="2.5"/><path d="M3 9h18M7 6.8h.01M10 6.8h.01"/></svg></div><h4>The official web UIs</h4><p>The originals' own UI builds, every settings page included, at the pinned versions.</p></div>
+          <div class="card reveal d1"><div class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7 3 12l5 5M16 7l5 5-5 5M13.5 5l-3 14"/></svg></div><h4>The same API, checked</h4><p>The test suite replays requests recorded against the real applications and compares the answers.</p></div>
+          <div class="card reveal d2"><div class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 0 1 13.7-5.6L20 8.5M20 4v4.5h-4.5"/><path d="M20 12a8 8 0 0 1-13.7 5.6L4 15.5M4 20v-4.5h4.5"/></svg></div><h4>Follows the originals</h4><p>New upstream releases are followed one by one, each assessed before it lands.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter alt" id="move">
+      <div class="wrap">
+        <div class="chapter-head reveal">
+          <h2>Move over in one start.</h2>
+          <p>At its first start Unarr imports each original: database, <code>config.xml</code>, port, URL base, API key and login, posters, and Prowlarr's definitions.</p>
+        </div>
+        <div class="diagram reveal">
+          <div class="node"><b>Your originals' folders</b><small>mounted read-only</small></div>
+          <div class="arrow"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M15 8l4 4-4 4"/></svg></div>
+          <div class="node"><b>Unarr</b><small>its own copy in <code>/config</code></small></div>
+        </div>
+        <div class="grid">
+          <div class="card reveal"><div class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="10.5" width="15" height="10.5" rx="2.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/></svg></div><h4>Originals untouched</h4><p>Their databases are opened read-only; none of their data changes.</p></div>
+          <div class="card reveal d1"><div class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 14 4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11"/></svg></div><h4>A way back</h4><p>Stop Unarr and start the original on its own folder, as it was.</p></div>
+          <div class="card reveal d2"><div class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M8.3 10.9 15.7 7.1M8.3 13.1l7.4 3.8"/></svg></div><h4>Same host names</h4><p>Network aliases keep <code>sonarr</code>, <code>radarr</code>, <code>prowlarr</code> and <code>lidarr</code> reachable as before.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter" id="features">
+      <div class="wrap">
+        <div class="chapter-head reveal">
+          <h2>What it does.</h2>
+          <p>The work the originals do every day, with their decision rules.</p>
+        </div>
+        <div class="bento">
+          <div class="tile w2 reveal"><h3>Search</h3><p>Newznab and Torznab indexers, with the originals' qualities, profiles and custom formats.</p></div>
+          <div class="tile w2 reveal d1"><h3>Download clients</h3><p>SABnzbd, NZBGet, qBittorrent and Transmission.</p></div>
+          <div class="tile w2 reveal d2"><h3>Import and rename</h3><p>Completed downloads imported and renamed, media info through <code>ffprobe</code>.</p></div>
+          <div class="tile w2 reveal"><h3>Metadata</h3><p>Series, movies, artists and albums looked up and refreshed from the originals' metadata servers.</p></div>
+          <div class="tile w2 reveal d1"><h3>Notifications and lists</h3><p>Discord, webhook and Plex. Simkl lists, and IMDb lists for Radarr.</p></div>
+          <div class="tile w2 reveal d2"><h3>Backups</h3><p>Backups and restore, an original's backup included.</p></div>
+          <div class="tile w3 reveal"><h3>Prowlarr, complete</h3><p>Cardigann definitions with their daily update, the native indexers, FlareSolverr, HTTP and SOCKS proxies, and the sync into Sonarr, Radarr and Lidarr, inside Unarr or outside it.</p></div>
+          <div class="tile w3 reveal d1"><h3>Fewer indexer queries</h3><p>A search repeated within 15 minutes, such as an interactive search after an automatic one, is answered from what the indexers said the first time. It can be turned off.</p></div>
+          <div class="tile w6 reveal"><h3>Built to keep running</h3><p>One static binary and one process, in a distroless image. An internal error costs one request or one command, not the process.</p></div>
+        </div>
+        <div class="nots reveal">
+          <h3>What it does not do</h3>
+          <ul>
+            <li>Other notifications, import lists, download clients or indexer kinds: they keep their settings and do nothing.</li>
+            <li>Metadata files (Kodi, Emby and the like) and import scripts.</li>
+            <li>HTTPS (put a reverse proxy in front), OIDC sign-in, UI languages other than English, PostgreSQL, a built-in updater.</li>
+            <li>Lidarr's plugins, extra files such as lyrics, and tag writing for formats other than FLAC and MP3.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter alt" id="get">
+      <div class="wrap">
+        <div class="chapter-head reveal">
+          <h2>Get Unarr.</h2>
+          <p>A Docker image for amd64 and arm64. No version is released yet: use the <code>main</code> tag until 0.1.0.</p>
+        </div>
+        <div class="steps">
+          <div class="step reveal"><h4>Back up</h4><p>Stop the originals and back up their config folders.</p></div>
+          <div class="step reveal d1"><h4>Mount</h4><p>Each original's config folder read-only, and your media at the paths the originals saw.</p></div>
+          <div class="step reveal d2"><h4>Start</h4><p>Unarr imports everything, then open the web UIs and log in as before.</p></div>
+        </div>
+<pre class="compose reveal"><span class="k">services:</span>
+  <span class="k">unarr:</span>
+    <span class="k">image:</span> <span class="s">ghcr.io/unarr-hq/unarr:main</span>
+    <span class="k">user:</span> <span class="s">"1000:1000"</span>            <span class="c"># owner of ./unarr</span>
+    <span class="k">environment:</span>
+      <span class="k">UNARR_PERSONALITIES:</span> <span class="s">sonarr,radarr,prowlarr,lidarr</span>
+      <span class="k">UNARR_IMPORT_FROM:</span> <span class="s">/import/sonarr,/import/radarr,/import/prowlarr,/import/lidarr</span>
+    <span class="k">ports:</span> [<span class="s">"8989:8989"</span>, <span class="s">"7878:7878"</span>, <span class="s">"9696:9696"</span>, <span class="s">"8686:8686"</span>]
+    <span class="k">volumes:</span>
+      - <span class="s">./unarr:/config</span>
+      - <span class="s">./sonarr:/import/sonarr:ro</span>
+      - <span class="s">./radarr:/import/radarr:ro</span>
+      - <span class="s">./prowlarr:/import/prowlarr:ro</span>
+      - <span class="s">./lidarr:/import/lidarr:ro</span>
+      - <span class="s">/data:/data</span>              <span class="c"># your media and downloads</span>
+    <span class="k">restart:</span> <span class="s">unless-stopped</span></pre>
+        <p class="caption reveal">A fresh install needs only <code>UNARR_PERSONALITIES</code> and <code>/config</code>. The <a href="https://github.com/unarr-hq/unarr#getting-started">README</a> covers the network aliases, <code>fpcalc</code> for Lidarr and every option.</p>
+      </div>
+    </section>
+
+    <section class="chapter" id="faq">
+      <div class="wrap">
+        <div class="chapter-head reveal"><h2>Questions.</h2></div>
+        <div class="faq reveal">
+          <details><summary>What does the name mean?</summary><p>It reads as <em>un arr</em>, "one arr" in Italian, and as <em>un-arr</em>.</p></details>
+          <details><summary>Is it ready for daily use?</summary><p>It is a preview. It runs a real library every day, and the first version, 0.1.0, will stay a preview until it has run a few weeks in daily use.</p></details>
+          <details><summary>Will my apps and scripts keep working?</summary><p>Anything that talks to the originals' APIs with their keys and addresses: Unarr answers on the same ports, with the same API keys, as the same versions.</p></details>
+          <details><summary>Can I go back to the originals?</summary><p>Yes. Unarr never changes the originals' data: stop it and start the original on its own folder. The original will not know what Unarr did meanwhile.</p></details>
+          <details><summary>Is it free?</summary><p>Yes. Unarr is open source under the GPL-3.0-or-later licence, and reuses code from the GPL-licensed originals where it makes sense.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="final">
+      <div class="wrap reveal">
+        <img class="logo" src="assets/icon-512.png" alt="" width="512" height="512">
+        <h2>Same arrs, less of everything.</h2>
+        <p>Point it at your originals' folders and keep the tools you already use.</p>
+        <div class="btns"><a class="btn primary" href="#get">Get Unarr</a><a class="btn" href="https://github.com/unarr-hq/unarr">GitHub</a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap cols">
+      <div>Unarr · open source under GPL-3.0-or-later<br>
+      Unarr is not affiliated with Sonarr, Radarr, Prowlarr, Lidarr or the Servarr team. The embedded web UIs are their builds and carry their names and logos.</div>
+      <div><a href="https://github.com/unarr-hq/unarr/issues">Support</a><a href="https://github.com/unarr-hq/unarr">Source</a></div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var nav = document.getElementById('nav');
+      var onScroll = function () { nav.classList.toggle('scrolled', window.scrollY > 8); };
+      window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+      var els = document.querySelectorAll('.reveal');
+      if (!('IntersectionObserver' in window)) { els.forEach(function (e) { e.classList.add('in'); }); return; }
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
+      }, { rootMargin: '0px 0px -10% 0px', threshold: 0.12 });
+      els.forEach(function (e) { io.observe(e); });
+    })();
+  </script>
+</body>
+</html>
