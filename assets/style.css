@@ -152,12 +152,6 @@ a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outli
 .w2 { grid-column: span 2; } .w3 { grid-column: span 3; } .w6 { grid-column: span 6; }
 @media (max-width: 860px) { .bento { grid-template-columns: 1fr; } .w2, .w3, .w6 { grid-column: auto; } }
 
-/* Not done list */
-.nots { max-width: 780px; margin: 56px auto 0; background: var(--surface); border: 1px solid var(--line); border-radius: 20px; padding: 26px 30px; }
-.nots h3 { margin: 0 0 10px; font-size: 20px; }
-.nots ul { margin: 0; padding-left: 20px; color: var(--muted); }
-.nots li { margin: 4px 0; }
-
 /* Steps */
 .steps { counter-reset: s; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
 .step { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; display: grid; grid-template-columns: 30px 1fr; gap: 6px 12px; align-items: center; }
