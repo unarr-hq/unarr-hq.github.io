@@ -186,7 +186,8 @@ pre.compose .k { color: #ffb170; } pre.compose .c { color: #8a9097; } pre.compos
 .sponsor-btns { display: flex; gap: 14px; justify-content: center; align-items: center; flex-wrap: wrap; margin-top: 16px; }
 .gh-sponsor { display: inline-flex; align-items: center; gap: 8px; }
 .gh-sponsor svg { width: 16px; height: 16px; fill: #db61a2; }
-.sponsor-btns .bmc-btn { height: 51px; min-width: 0; border-radius: 999px; font-size: 24px; padding: 0 22px; }
+.sponsor-btns .bmc-btn { height: 51px; min-width: 0; border-radius: 999px; font-size: 24px; padding: 0 22px; transition: background-color .15s; }
+.sponsor-btns .bmc-btn:hover { background-color: #F5CF00 !important; }
 
 footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; padding: 28px 0 44px; }
 footer .cols { display: flex; justify-content: space-between; gap: 24px; flex-wrap: wrap; }
