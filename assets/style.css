@@ -181,6 +181,8 @@ pre.compose .k { color: #ffb170; } pre.compose .c { color: #8a9097; } pre.compos
 .final img { width: 72px; height: 72px; margin: 0 auto 18px; }
 .final h2 { font-size: clamp(30px, 5vw, 46px); letter-spacing: -0.02em; margin: 0 0 12px; }
 .final p { color: var(--muted); font-size: 19px; margin: 0 0 26px; }
+.final .support { font-size: 15px; margin: 28px auto 0; max-width: 560px; }
+.final .support a { color: var(--text); }
 
 footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; padding: 28px 0 44px; }
 footer .cols { display: flex; justify-content: space-between; gap: 24px; flex-wrap: wrap; }
