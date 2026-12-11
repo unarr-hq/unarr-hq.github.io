@@ -187,7 +187,7 @@ pre.compose .k { color: #ffb170; } pre.compose .c { color: #8a9097; } pre.compos
 .gh-sponsor { display: inline-flex; align-items: center; gap: 8px; }
 .gh-sponsor svg { width: 16px; height: 16px; fill: #db61a2; }
 .patreon { display: inline-flex; align-items: center; gap: 8px; }
-.patreon svg { width: 15px; height: 15px; fill: #FF424D; }
+.patreon svg { width: 18px; height: 18px; fill: #FF424D; }
 .sponsor-btns .bmc-btn { height: 51px; min-width: 0; border-radius: 999px; font-size: 24px; padding: 0 22px; transition: background-color .15s; }
 .sponsor-btns .bmc-btn:hover { background-color: #F5CF00 !important; }
 
