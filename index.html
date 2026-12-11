@@ -150,9 +150,9 @@
           <p>A Docker image for amd64 and arm64.</p>
         </div>
         <div class="steps">
-          <div class="step reveal"><h4>Back up</h4><p>Stop the originals and back up their config folders.</p></div>
-          <div class="step reveal d1"><h4>Mount</h4><p>Each original's config folder read-only, and your media at the paths the originals saw.</p></div>
-          <div class="step reveal d2"><h4>Start</h4><p>Unarr imports everything, then open the web UIs and log in as before.</p></div>
+          <div class="step reveal"><h4>Create the folder</h4><p><code>mkdir unarr</code> first, so it belongs to you and not to root.</p></div>
+          <div class="step reveal d1"><h4>Start</h4><p>Save the file below as <code>compose.yml</code> and run <code>docker compose up -d</code>.</p></div>
+          <div class="step reveal d2"><h4>Open</h4><p>Sonarr on port 8989, Radarr 7878, Prowlarr 9696, Lidarr 8686, and set them up as you would the originals.</p></div>
         </div>
 <pre class="compose reveal"><span class="k">services:</span>
   <span class="k">unarr:</span>
@@ -160,17 +160,12 @@
     <span class="k">user:</span> <span class="s">"1000:1000"</span>            <span class="c"># owner of ./unarr</span>
     <span class="k">environment:</span>
       <span class="k">UNARR_PERSONALITIES:</span> <span class="s">sonarr,radarr,prowlarr,lidarr</span>
-      <span class="k">UNARR_IMPORT_FROM:</span> <span class="s">/import/sonarr,/import/radarr,/import/prowlarr,/import/lidarr</span>
     <span class="k">ports:</span> [<span class="s">"8989:8989"</span>, <span class="s">"7878:7878"</span>, <span class="s">"9696:9696"</span>, <span class="s">"8686:8686"</span>]
     <span class="k">volumes:</span>
       - <span class="s">./unarr:/config</span>
-      - <span class="s">./sonarr:/import/sonarr:ro</span>
-      - <span class="s">./radarr:/import/radarr:ro</span>
-      - <span class="s">./prowlarr:/import/prowlarr:ro</span>
-      - <span class="s">./lidarr:/import/lidarr:ro</span>
       - <span class="s">/data:/data</span>              <span class="c"># your media and downloads</span>
     <span class="k">restart:</span> <span class="s">unless-stopped</span></pre>
-        <p class="caption reveal">Every other option is in the <a href="https://github.com/unarr-hq/unarr#getting-started">README</a>.</p>
+        <p class="caption reveal">Moving from Sonarr, Radarr, Prowlarr or Lidarr? The <a href="https://github.com/unarr-hq/unarr#moving-from-sonarr-radarr-prowlarr-and-lidarr">README</a> shows how Unarr imports them. Every other option is there too.</p>
       </div>
     </section>
 
