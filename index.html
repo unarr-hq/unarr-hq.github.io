@@ -118,7 +118,7 @@
         <div class="grid">
           <div class="card reveal"><div class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="10.5" width="15" height="10.5" rx="2.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/></svg></div><h4>Originals untouched</h4><p>Their databases are opened read-only; none of their data changes.</p></div>
           <div class="card reveal d1"><div class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 14 4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11"/></svg></div><h4>A way back</h4><p>Stop Unarr and start the original on its own folder, as it was.</p></div>
-          <div class="card reveal d2"><div class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M8.3 10.9 15.7 7.1M8.3 13.1l7.4 3.8"/></svg></div><h4>Same host names</h4><p>Network aliases keep <code>sonarr</code>, <code>radarr</code>, <code>prowlarr</code> and <code>lidarr</code> reachable as before.</p></div>
+          <div class="card reveal d2"><div class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M8.3 10.9 15.7 7.1M8.3 13.1l7.4 3.8"/></svg></div><h4>Same host names</h4><p>Give the container the network aliases <code>sonarr</code>, <code>radarr</code>, <code>prowlarr</code> and <code>lidarr</code>, as the <a href="https://github.com/unarr-hq/unarr#moving-from-sonarr-radarr-prowlarr-and-lidarr">README</a> shows, and your other containers reach it as before.</p></div>
         </div>
       </div>
     </section>
@@ -175,7 +175,7 @@
         <div class="faq reveal">
           <details><summary>What does the name mean?</summary><p>It reads as <em>un arr</em>, Italian for "one arr": one in place of four.</p></details>
           <details><summary>Is it ready for daily use?</summary><p>Yes. It runs Sonarr, Radarr, Prowlarr and Lidarr every day on a real library.</p></details>
-          <details><summary>Will my apps and scripts keep working?</summary><p>Anything that talks to the originals' APIs with their keys and addresses: Unarr answers on the same ports, with the same API keys, as the same versions.</p></details>
+          <details><summary>Will my apps and scripts keep working?</summary><p>Anything that talks to the originals' APIs: Unarr answers on the same ports, with the same API keys, as the same versions. Containers that reach them by name need the network aliases the README shows.</p></details>
           <details><summary>Can I go back to the originals?</summary><p>Yes. Unarr never changes the originals' data: stop it and start the original on its own folder. The original will not know what Unarr did meanwhile.</p></details>
           <details><summary>Is it free?</summary><p>Yes. Unarr is open source under the GPL-3.0-or-later licence, and reuses code from the GPL-licensed originals where it makes sense.</p></details>
         </div>
