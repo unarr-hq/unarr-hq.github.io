@@ -135,10 +135,6 @@ a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outli
 .card h4 { margin: 0; font-size: 17px; }
 .card p { grid-column: 1 / -1; margin: 0; color: var(--muted); font-size: 15px; }
 
-/* Clients */
-.clients { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin: -24px auto 48px; max-width: 900px; }
-.chip { padding: 7px 14px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); font-size: 14.5px; font-weight: 500; }
-
 /* Migration diagram */
 .diagram { display: flex; align-items: center; justify-content: center; gap: 18px; flex-wrap: wrap; margin: 0 auto 48px; }
 .node { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 18px 26px; text-align: center; min-width: 190px; box-shadow: var(--shadow); }
