@@ -184,7 +184,10 @@ pre.compose .k { color: #ffb170; } pre.compose .c { color: #8a9097; } pre.compos
 .final p { color: var(--muted); font-size: 19px; margin: 0 0 26px; }
 .final .support { font-size: 15px; margin: 28px auto 0; max-width: 560px; }
 .final .support a { color: var(--text); }
-.donate-btns { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-top: 16px; }
+.donate-btns { display: grid; grid-template-columns: repeat(4, max-content); gap: 12px; justify-content: center; margin-top: 16px; }
+.donate-btns .btn { padding: 12px 20px 12px 14px; }
+.donate-btns img { width: 24px; height: 24px; margin: 0; padding: 1px; border-radius: 50%; background: #fff; }
+@media (max-width: 920px) { .donate-btns { grid-template-columns: max-content; } }
 .donate-btns .sonarr { border-color: var(--sonarr); color: var(--sonarr); }
 .donate-btns .radarr { border-color: var(--radarr); color: var(--radarr); }
 .donate-btns .prowlarr { border-color: var(--prowlarr); color: var(--prowlarr); }
