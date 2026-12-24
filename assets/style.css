@@ -109,8 +109,6 @@ a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outli
 @media (max-width: 560px) { .mem { padding: 24px 18px 20px; } .bar { grid-template-columns: 64px 1fr; } .mrow .lbl { flex-direction: column; gap: 0; } .mrow .lbl small { text-align: left; } }
 
 /* Strip */
-.strip { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 34px; padding: 40px 0 10px; color: var(--muted); font-size: 15px; }
-.strip span::before { content: "✓"; color: var(--accent); font-weight: 700; margin-right: 8px; }
 
 /* Chapters */
 .chapter { padding: 96px 0; }
