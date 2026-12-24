@@ -119,10 +119,10 @@ a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outli
 /* Personalities */
 .pers { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
 .per { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px 22px 20px; border-top: 4px solid var(--c); }
-.per h3 { margin: 0 0 2px; font-size: 22px; }
+.per h3 { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; column-gap: 8px; margin: 0 0 2px; font-size: 22px; }
 .per .port { font: 600 13.5px/1.4 ui-monospace, "SF Mono", Menlo, monospace; color: var(--c); }
 .per p { margin: 10px 0 0; color: var(--muted); font-size: 15px; }
-.per .ver { min-height: 1.6em; font-size: 13.5px; }
+.per .ver { color: var(--muted); font-size: 13.5px; font-weight: 400; letter-spacing: 0; }
 @media (max-width: 900px) { .pers { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 520px) { .pers { grid-template-columns: 1fr; } }
 
