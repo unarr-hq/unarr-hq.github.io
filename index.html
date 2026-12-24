@@ -233,7 +233,7 @@
         var app = el.dataset.app;
         fetch('https://raw.githubusercontent.com/unarr-hq/unarr/' + rel.tag_name + '/upstream/' + app.toLowerCase() + '.pin').then(function (r) { return r.text(); }).then(function (pin) {
           var v = pin.match(/^version = (.+)$/m);
-          if (v) el.textContent = v[1];
+          if (v) el.textContent = 'v. ' + v[1];
         }).catch(function () {});
       });
     }).catch(function () {});
