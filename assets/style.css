@@ -123,6 +123,7 @@ a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outli
 .per h3 { margin: 0 0 2px; font-size: 22px; }
 .per .port { font: 600 13.5px/1.4 ui-monospace, "SF Mono", Menlo, monospace; color: var(--c); }
 .per p { margin: 10px 0 0; color: var(--muted); font-size: 15px; }
+.per .ver { min-height: 1.6em; font-size: 13.5px; }
 @media (max-width: 900px) { .pers { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 520px) { .pers { grid-template-columns: 1fr; } }
 
