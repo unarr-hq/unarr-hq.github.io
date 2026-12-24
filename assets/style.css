@@ -188,8 +188,6 @@ pre.compose .k { color: #ffb170; } pre.compose .c { color: #8a9097; } pre.compos
 .donate-btns .lidarr { border-color: var(--lidarr); color: var(--lidarr); }
 
 footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; padding: 28px 0 44px; }
-footer .cols { display: flex; justify-content: space-between; gap: 24px; flex-wrap: wrap; }
-footer a { color: var(--muted); margin-right: 16px; }
 
 /* Line icons */
 svg.i { width: 22px; height: 22px; fill: none; stroke: var(--accent); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; display: block; }
