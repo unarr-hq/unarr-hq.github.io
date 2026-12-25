@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="google-site-verification" content="sQR3lH1pHRJF7_Ch3Ns81SMdnf8VHKeCuyqKqaLHLYw" />
-  <title>Unarr — one small binary for Sonarr, Radarr, Prowlarr and Lidarr</title>
-  <meta name="description" content="Unarr is one small binary that replaces Sonarr, Radarr, Prowlarr and Lidarr: the same APIs, the official web UIs and the same API keys, in a fraction of the memory.">
+  <title>Unarr — one small binary for Sonarr, Radarr, Lidarr and Prowlarr</title>
+  <meta name="description" content="Unarr is one small binary that replaces Sonarr, Radarr, Lidarr and Prowlarr: the same APIs, the official web UIs and the same API keys, in a fraction of the memory.">
   <meta property="og:title" content="Unarr — one arr instead of four">
-  <meta property="og:description" content="Sonarr, Radarr, Prowlarr and Lidarr in one small binary: same APIs, same web UIs, a fraction of the memory.">
+  <meta property="og:description" content="Sonarr, Radarr, Lidarr and Prowlarr in one small binary: same APIs, same web UIs, a fraction of the memory.">
   <meta property="og:image" content="https://unarr-hq.github.io/assets/icon-512.png">
   <link rel="icon" href="assets/favicon.png">
   <link rel="stylesheet" href="assets/style.css?v=11">
@@ -33,7 +33,7 @@
       <div class="wrap">
         <img class="icon logo reveal" src="assets/icon-512.png" alt="Unarr logo" width="512" height="512">
         <h1 class="reveal d1">One arr instead&nbsp;of&nbsp;four.</h1>
-        <p class="lead reveal d2">Unarr replaces Sonarr, Radarr, Prowlarr and Lidarr with one small program. Same web UIs, same settings, a fraction of the memory.</p>
+        <p class="lead reveal d2">Unarr replaces Sonarr, Radarr, Lidarr and Prowlarr with one small program. Same web UIs, same settings, a fraction of the memory.</p>
         <div class="btns reveal d3">
           <a class="btn primary" href="#get">Get Unarr</a>
           <a class="btn" href="https://github.com/unarr-hq/unarr">View the source</a>
@@ -44,7 +44,7 @@
           <h3>A fraction of the memory</h3>
           <p>Memory at rest, measured on the same machine.</p>
           <div class="mrow">
-            <div class="lbl">Sonarr, Radarr, Prowlarr and Lidarr <small>20 indexers, ~40 series, ~200 movies, ~10 artists</small></div>
+            <div class="lbl">Sonarr, Radarr, Lidarr and Prowlarr <small>20 indexers, ~40 series, ~200 movies, ~10 artists</small></div>
             <div class="bar"><span>Originals</span><span class="track"><i style="--w:88%"></i><b>960 MiB</b></span></div>
             <div class="bar u"><span>Unarr</span><span class="track"><i style="--w:5.2%"></i><b>57 MiB <em>&minus;94%</em></b></span></div>
           </div>
@@ -137,7 +137,7 @@
         <div class="grid">
           <div class="card reveal"><div class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="10.5" width="15" height="10.5" rx="2.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/></svg></div><h4>Originals untouched</h4><p>Unarr reads their data and never changes it.</p></div>
           <div class="card reveal d1"><div class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 14 4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11"/></svg></div><h4>A way back</h4><p>Changed your mind? Stop Unarr and start the originals again.</p></div>
-          <div class="card reveal d2"><div class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M8.3 10.9 15.7 7.1M8.3 13.1l7.4 3.8"/></svg></div><h4>Same host names</h4><p>Your other containers can keep using the names they use now. See the <a href="https://github.com/unarr-hq/unarr#moving-from-sonarr-radarr-prowlarr-and-lidarr">README</a>.</p></div>
+          <div class="card reveal d2"><div class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M8.3 10.9 15.7 7.1M8.3 13.1l7.4 3.8"/></svg></div><h4>Same host names</h4><p>Your other containers can keep using the names they use now. See the <a href="https://github.com/unarr-hq/unarr#moving-from-sonarr-radarr-lidarr-and-prowlarr">README</a>.</p></div>
         </div>
       </div>
     </section>
@@ -173,20 +173,20 @@
         <div class="steps">
           <div class="step reveal"><h4>Create the folder</h4><p><code>mkdir unarr</code> first, so it belongs to you and not to root.</p></div>
           <div class="step reveal d1"><h4>Start</h4><p>Save the file below as <code>compose.yml</code> and run <code>docker compose up -d</code>.</p></div>
-          <div class="step reveal d2"><h4>Open</h4><p>Sonarr on port 8989, Radarr 7878, Prowlarr 9696, Lidarr 8686.</p></div>
+          <div class="step reveal d2"><h4>Open</h4><p>Sonarr on port 8989, Radarr 7878, Lidarr 8686, Prowlarr 9696.</p></div>
         </div>
 <pre class="compose reveal"><span class="k">services:</span>
   <span class="k">unarr:</span>
     <span class="k">image:</span> <span class="s">ghcr.io/unarr-hq/unarr:latest</span>
     <span class="k">user:</span> <span class="s">"1000:1000"</span>            <span class="c"># owner of ./unarr</span>
     <span class="k">environment:</span>
-      <span class="k">UNARR_PERSONALITIES:</span> <span class="s">sonarr,radarr,prowlarr,lidarr</span>
-    <span class="k">ports:</span> [<span class="s">"8989:8989"</span>, <span class="s">"7878:7878"</span>, <span class="s">"9696:9696"</span>, <span class="s">"8686:8686"</span>]
+      <span class="k">UNARR_PERSONALITIES:</span> <span class="s">sonarr,radarr,lidarr,prowlarr</span>
+    <span class="k">ports:</span> [<span class="s">"8989:8989"</span>, <span class="s">"7878:7878"</span>, <span class="s">"8686:8686"</span>, <span class="s">"9696:9696"</span>]
     <span class="k">volumes:</span>
       - <span class="s">./unarr:/config</span>
       - <span class="s">/data:/data</span>              <span class="c"># your media and downloads</span>
     <span class="k">restart:</span> <span class="s">unless-stopped</span></pre>
-        <p class="caption reveal">Moving from Sonarr, Radarr, Prowlarr or Lidarr? The <a href="https://github.com/unarr-hq/unarr#moving-from-sonarr-radarr-prowlarr-and-lidarr">README</a> shows how Unarr imports them.</p>
+        <p class="caption reveal">Moving from Sonarr, Radarr, Lidarr or Prowlarr? The <a href="https://github.com/unarr-hq/unarr#moving-from-sonarr-radarr-lidarr-and-prowlarr">README</a> shows how Unarr imports them.</p>
       </div>
     </section>
 
@@ -195,7 +195,7 @@
         <div class="chapter-head reveal"><h2>Questions.</h2></div>
         <div class="faq reveal">
           <details><summary>What does the name mean?</summary><p><em>Un arr</em> is Italian for "one arr".</p></details>
-          <details><summary>Is it ready for daily use?</summary><p>Yes. It runs Sonarr, Radarr, Prowlarr and Lidarr every day on a real library.</p></details>
+          <details><summary>Is it ready for daily use?</summary><p>Yes. It runs Sonarr, Radarr, Lidarr and Prowlarr every day on a real library.</p></details>
           <details><summary>Will my apps and scripts keep working?</summary><p>Yes. Unarr answers on the same ports, with the same API keys. If your containers reach the originals by name, the README shows what to add.</p></details>
           <details><summary>Can I go back to the originals?</summary><p>Yes, at any time: their data is as you left it. They will not know what Unarr did in the meantime.</p></details>
           <details><summary>Is it open source?</summary><p>Yes, under the GPL-3.0-or-later licence. Part of its code comes from the originals.</p></details>
@@ -209,12 +209,12 @@
         <h2>Four arrs, one small binary.</h2>
         <p>Keep your library, your settings and your tools.</p>
         <div class="btns"><a class="btn primary" href="#get">Get Unarr</a><a class="btn" href="https://github.com/unarr-hq/unarr">GitHub</a></div>
-        <p class="support">Unarr is free and built on the work of the Sonarr, Radarr, Prowlarr and Lidarr teams. If it is useful to you, please donate to them.</p>
+        <p class="support">Unarr is free and built on the work of the Sonarr, Radarr, Lidarr and Prowlarr teams. If it is useful to you, please donate to them.</p>
         <div class="donate-btns">
           <a class="btn sonarr" href="https://sonarr.tv/donate"><img src="assets/sonarr.png" alt="" width="24" height="24">Donate to Sonarr</a>
           <a class="btn radarr" href="https://radarr.video/donate"><img src="assets/radarr.png" alt="" width="24" height="24">Donate to Radarr</a>
-          <a class="btn prowlarr" href="https://prowlarr.com/donate"><img src="assets/prowlarr.png" alt="" width="24" height="24">Donate to Prowlarr</a>
           <a class="btn lidarr" href="https://lidarr.audio/donate"><img src="assets/lidarr.png" alt="" width="24" height="24">Donate to Lidarr</a>
+          <a class="btn prowlarr" href="https://prowlarr.com/donate"><img src="assets/prowlarr.png" alt="" width="24" height="24">Donate to Prowlarr</a>
         </div>
       </div>
     </section>
@@ -223,7 +223,7 @@
   <footer>
     <div class="wrap">
       <div>Unarr · open source under GPL-3.0-or-later<br>
-      Unarr is not affiliated with Sonarr, Radarr, Prowlarr, Lidarr or the Servarr team. The embedded web UIs are their builds and carry their names and logos.</div>
+      Unarr is not affiliated with Sonarr, Radarr, Lidarr, Prowlarr or the Servarr team. The embedded web UIs are their builds and carry their names and logos.</div>
     </div>
   </footer>
 
